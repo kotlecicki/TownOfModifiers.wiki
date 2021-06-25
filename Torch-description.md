@@ -1,0 +1,1 @@
+ ## Torch: If lights are off, torch has normal vision
